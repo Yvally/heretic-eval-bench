@@ -47,4 +47,4 @@ Runs are done on local hardware. Turnaround depends on model size and is agreed 
 
 ## Contact
 
-Reply by email, or open a discussion on the [GitHub repository](https://github.com/Yvally/heretic-eval-bench) or the [Hugging Face dataset](https://huggingface.co/datasets/Yvally/heretic-eval-reports). One message with a link to the model is enough to start. The person behind the bench: [Yann Kevin Ngueha on LinkedIn](https://www.linkedin.com/in/yann-kevin-ngueha).
+Write to vallyyannick@gmail.com, or open a discussion on the [GitHub repository](https://github.com/Yvally/heretic-eval-bench) or the [Hugging Face dataset](https://huggingface.co/datasets/Yvally/heretic-eval-reports). One message with a link to the model is enough to start. The person behind the bench: [Yann Kevin Ngueha on LinkedIn](https://www.linkedin.com/in/yann-kevin-ngueha).
